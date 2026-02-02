@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <title>SERVIZI 1° PIANO EDICOLA (AS) BLOCCO F</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+  <meta charset="utf-8"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="stylesheet" href="bootstrap.min.css">
+  
+  <style type="text/css">
+	body, h1, h2, h3, h4, h5, h6 {
+	  font-family: "Segoe UI", Arial, sans-serif;
+	  line-height 1.0;
+	}
+		
+	#img_main {
+		height: 480px;
+		margin-top: 10px;
+	}
+	
+	.border-right {
+		border-right: 3px solid #575657 !important;
+	}
+	
+	.margin_top {
+		margin-top: 15px;
+	}
+	
+	iframe {
+		border-width: 0px;
+		width: 100%;
+		height: 100%;
+	}
+	
+	.col-sm-6 {
+		height: 850px;
+	}
+  </style>
+  
+</head>
+
+<script type="text/javascript">
+
+    function showx(CambiaPagine){
+ 
+        CambiaPagine();
+    }
+
+    function CambiaPagine(){
+
+    
+    var ip = location.host;
+    var ipnostring = ip.split('.').join('\.');
+
+    
+//    alert(ip+"   "+ipnostring);
+
+    ip = ip.split(".");
+    
+//    alert (ip[3]);
+
+    var iplastport = ip[3].split(":");
+    //alert (iplastport[0]+ "porta "+iplastport[1]);
+    
+    var newlastip= parseInt(iplastport[0])+1;
+    var newlastport= parseInt(iplastport[1])+1;
+
+    pagina1="http://"+ipnostring+"/occupancy-estimator/ol.html";
+    if (iplastport[1]=""){
+        pagina2="http://"+ip[0]+"\."+ip[1]+"\."+ip[2]+"\."+newlastip+"/occupancy-estimator/ol.html";
+    }
+    else
+    {
+      pagina2="http://"+ip[0]+"\."+ip[1]+"\."+ip[2]+"\."+iplastport[0]+"\:"+newlastport+"/occupancy-estimator/ol.html";
+
+    }
+
+
+    //    alert ( pagina1+"     "+pagina2 );
+    document.getElementById("Frame-1").src = pagina1;
+    document.getElementById("Frame-2").src = pagina2;
+    //window.frames['Frame-1'].location.replace(pagina1);
+    //window.frames['Frame-2'].location.replace(pagina2);
+
+}
+
+</script>
+
+
+<body >
+
+	
+
+
+	
+  
+	<div class="content">
+		
+		<div class="row no-gutters" id="main_title">
+			<img src="images/Coopservice-logo.svg" class="rounded mx-auto d-block" alt="Coopservice" style="height: 100px;">
+		</div>
+		
+		<div class="row no-gutters margin_top">
+		
+			<div class="col-sm-6 text-center border-right">
+				
+
+<!--
+
+        <div id="title_gender">
+					<h3 class="font-italic">Toilet </h3>
+				</div>
+				
+      -->
+
+
+        <iframe onload="reloadOnce1(this)" id="Frame-1" src="/occupancy-estimator/.api?live-occupancy.json" title="Frame-1"></iframe>
+
+
+                <script>
+                var iframeLoadCount = 0;
+                function reloadOnce1(iframe) {
+                  iframeLoadCount ++;
+                  if (iframeLoadCount <= 1) {
+                    iframe.contentWindow.location.reload();
+                    console.log("reload()");
+                  }
+                }
+                </script>
+                
+
+
+			</div>
+			
+			<div class="col-sm-6 text-center">
+				
+<!--
+
+				<div id="title_gender">
+					<h3 class="font-italic">Toilet </h3>
+				</div>
+      -->				
+				<iframe onload="reloadOnce2(this)" id="Frame-2"  src="/occupancy-estimator/.api?live-occupancy.json" title="Frame-2"></iframe>
+
+                <script>
+                    var iframeLoadCount = 0;
+                    function reloadOnce2(iframe) {
+                      iframeLoadCount ++;
+                      if (iframeLoadCount <= 1) {
+                        iframe.contentWindow.location.reload();
+                        console.log("reload()");
+                      }
+                    }
+                    </script>
+
+
+
+
+
+            </div>
+			
+		</div>
+
+	</div>
+
+    <script type="text/javascript">
+
+    
+        CambiaPagine();
+
+</script>
+
+
+
+</body>
+</html>

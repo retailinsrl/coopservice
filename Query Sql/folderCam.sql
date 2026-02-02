@@ -1,0 +1,19 @@
+
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (40,'B01U1-ACCC8EF5C29B','ACCC8EF5C29B',144485,81);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (41,'B01D1-ACCC8ED52CBA','ACCC8ED52CBA',144485,82);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (42,'B02U1-ACCC8EF5C211','ACCC8EF5C211',144485,84);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (43,'B02D1-ACCC8EF5CSA1','ACCC8EF5CSA1',144485,85);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (44,'B04U1-ACCC8EF5C28A','ACCC8EF5C28A',144485,87);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (45,'B04D1-ACCC8EF5C291','ACCC8EF5C291',144485,88);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (46,'B06U1-ACCC8EF5C2A8','ACCC8EF5C2A8',144485,90);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (47,'B06D1-ACCC8EF5C2A4','ACCC8EF5C2A4',144485,91);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (48,'B08U1-ACCC8EF5C29E','ACCC8EF5C29E',144485,93);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (49,'B08D1-B8A44F02817D','ACCC8EF5C29E',144485,94);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (50,'B09U1-B8A44F028189','B8A44F028189',144485,96);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (51,'B09D1-B8A44F02817F','B8A44F02817F',144485,97);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (52,'B10U1-B8A44F09FC5D','B8A44F09FC5D',144485,99);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (53,'B10D1-B8A44F09FC49','B8A44F09FC49',144485,100);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (54,'B11U1-B8A44F09FC96','B8A44F09FC96',144485,102);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (55,'B11U2-B8A44F09FC7F','B8A44F09FC7F',144485,103);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (56,'B11D1-B8A44F09FBCB','B8A44F09FBCB',144485,104);
+insert into `FolderCam`(`id`,`name`,`serial`,`folder_id`,`folderCounter_id`) values (57,'B11D2-B8A44F09FC9B','B8A44F09FC9B',144485,105);
